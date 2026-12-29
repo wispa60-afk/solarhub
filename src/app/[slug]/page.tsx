@@ -25,6 +25,7 @@ export async function generateMetadata({
   const article = await getArticleBySlug(params.slug)
   if (!article) return {}
   return {
+    alternates: { canonical: `https://www.${siteConfig.domain}/${article.slug}` },
     title: article.title,
     description: article.excerpt,
     // Drafts are unlisted (staged or retired duplicates) — keep them out of search.
@@ -33,6 +34,7 @@ export async function generateMetadata({
       title: article.title,
       description: article.excerpt,
       type: "article",
+      url: `https://www.${siteConfig.domain}/${article.slug}`,
       publishedTime: article.publishedAt,
       images: article.image ? [article.image] : undefined,
     },

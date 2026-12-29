@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { siteConfig } from "@/../site.config"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: `About ${siteConfig.name}`,
   description: `Who's behind ${siteConfig.name}: plain-English ${siteConfig.tagline.replace(/^Australia's /, "").replace(/ Guide$/, "").toLowerCase()} guides for Australian homeowners, how we research articles, and how to get in touch.`,
 }

@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { siteConfig } from "@/../site.config"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy Policy",
   description: `How ${siteConfig.name} collects, uses and protects your information, including cookies, analytics, newsletter sign-ups and quote requests.`,
 }

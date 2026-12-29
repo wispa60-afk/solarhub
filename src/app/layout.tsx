@@ -6,6 +6,7 @@ import "./globals.css"
 import Script from "next/script"
 
 export const metadata: Metadata = {
+  metadataBase: new URL(`https://www.${siteConfig.domain}`),
   title: {
     default: `${siteConfig.name} — ${siteConfig.tagline}`,
     template: `%s | ${siteConfig.name}`,

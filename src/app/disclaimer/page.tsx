@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { siteConfig } from "@/../site.config"
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/disclaimer" },
   title: "Disclaimer",
   description: `${siteConfig.name} articles are general information only, not professional advice. Check costs, licences and rules with a qualified local tradie.`,
 }

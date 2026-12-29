@@ -28,6 +28,7 @@ export async function generateMetadata({
     siteConfig.categories.find((c) => slugify(c) === params.cat) ??
     params.cat
   return {
+    alternates: { canonical: `https://www.${siteConfig.domain}/category/${params.cat}` },
     title: `${label} Guides & Articles`,
     description: `${label} guides from ${siteConfig.name}: costs, planning tips and what to ask before you hire, written for Australian homeowners.`,
   }

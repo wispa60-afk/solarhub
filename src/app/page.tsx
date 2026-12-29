@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import { getAllArticles } from "@/lib/articles"
 import { siteConfig } from "@/../site.config"
 import { ArticleCard } from "@/components/ArticleCard"
@@ -7,6 +8,10 @@ import { CrossPromo } from "@/components/CrossPromo"
 import { NewsletterSignup } from "@/components/NewsletterSignup"
 import { BusinessAd } from "@/components/BusinessAd"
 import { LocalTradies } from "@/components/LocalTradies"
+
+export const metadata: Metadata = {
+  alternates: { canonical: `https://www.${siteConfig.domain}/` },
+}
 
 export const revalidate = 300
 

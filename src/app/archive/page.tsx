@@ -6,6 +6,7 @@ import { ArchiveClient } from "./ArchiveClient"
 export const revalidate = 300
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/archive" },
   title: "All Articles",
   description: `Every ${siteConfig.name} article in one place: browse ${siteConfig.tagline.replace(/^Australia's /, "").replace(/ Guide$/, "").toLowerCase()} guides by date and category, from costs and planning to maintenance.`,
 }

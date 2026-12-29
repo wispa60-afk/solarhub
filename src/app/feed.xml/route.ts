@@ -3,7 +3,7 @@ import { siteConfig } from "@/../site.config"
 
 export async function GET() {
   const articles = (await getAllArticles()).slice(0, 20)
-  const base = `https://${siteConfig.domain}`
+  const base = `https://www.${siteConfig.domain}`
 
   const items = articles
     .map(
@@ -14,7 +14,7 @@ export async function GET() {
       <description><![CDATA[${a.excerpt}]]></description>
       <pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate>
       <category><![CDATA[${a.category}]]></category>
-      <guid>${base}/${a.slug}</guid>
+      <guid>https://${siteConfig.domain}/${a.slug}</guid>
     </item>`
     )
     .join("")
